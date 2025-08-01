@@ -1,0 +1,6 @@
+ID: Tc001
+Titulo: Validar carga de pagina 
+Precondicion: Tener index.html abierto en el navegador.
+Pasos: abrir la pagina.
+Verificar que el titulo (h1) " Hola soy Luis :" aparece.
+Resultado esperado: El titulo exisate y es legible 

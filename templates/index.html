@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang+"es"></html>
+
+<head>
+  <meta charset="UTF-8"/>
+  <meta name= "viewport" content= "width=device-width, initial-scale=1.0" /> 
+  <title>Mi portafolio  - David </title>
+  <link rel="stylesheet" href= "{{ url_for('static', filename='style/style.css') }}"> >
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#sobre-mi">Sobre mi</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="sobre-mi">
+    <h1>Hola soy David</h1>
+    <img src="{{ url_for('static', filename='img/mi-foto.jpeg')}}" alt="foto de luis" class="foto-perfil"
+    <p> soporte tecnico apacionado por la programacion, las matematicas y los videojuegos. Estoy aprendiendo desarrollo web y QA testing.Para especializarme profecionalmente </p>
+   <a href="{{ url_for('static', filename='docs/CV.pdf') }}" class="btn-descargar" target="_blank" rel="noopener noreferrer">
+  <i class="fas fa-file-download"></i> Ver CV
+</a>
+
+
+  </section>
+
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+    <url>
+      <li>Proyecto 1: Pagina basica con html y css.</li>
+      <li>Proyecto 2: Servidor local con Phyton</li>
+    </url>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Puedes escribirme a: <strong> dglez.test@gmail.com</strong></p>
+  </section>
+
+
+  <footer>
+    <p>&copy; 2025 David Gonzalez</p>
+  </footer>
+
+  <figure>
+   <img src="https://pm1.aminoapps.com/6223/a30f4be3f748039b9ddbb3c7ec93d08b7f9e1942_hq.jpg" 
+    alt="imagen"  
+    class="centrar-img">
+  </figure>
+
+</body>
+</html>
