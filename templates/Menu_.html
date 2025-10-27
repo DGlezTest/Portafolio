@@ -1,0 +1,66 @@
+<DOCTYPE html>
+<html lang="es">
+    <head>
+    <meta charset="UTF-8"/>
+    <meta name= "viewport" content= "width=device-width, initial-scale=1.0" />
+    <title>Menu - David</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style/carousel.css') }}">
+    </head>
+
+    <body>
+
+  <!-- Contenedor principal del carrusel -->
+  <div id="slideshow" class="slideshow">
+    <!-- Panel de Información (Izquierda) -->
+    <div class="info-panel">
+      <h2 id="info-title" class="info-title"></h2>
+      <p id="info-text" class="info-text"></p>
+    </div>
+
+    <!-- Contenedor del Carrusel Circular (Derecha) -->
+    <div class="carousel-container">
+      <div id="carousel" class="carousel">
+        <!-- Las diapositivas se insertarán aquí por JS -->
+      </div>
+    </div>
+
+    <!-- Controles de Navegación -->
+    <div class="arrow-controls">
+      <button id="prev-arrow" class="arrow left" aria-label="Anterior">&lt;</button>
+      <button id="next-arrow" class="arrow right" aria-label="Siguiente">&gt;</button>
+    </div>
+  </div>
+
+  <!-- Contenido original (oculto), usado para alimentar el JS -->
+  <div id="content-source" style="display: none;">
+    <section data-image-placeholder="true">
+      <h2>Descripción del proyecto</h2>
+      <p>Esta es una aplicacion de menu digital para restaurantes, donde los clientes pueden ver el menu y hacer pedidos en linea. La aplicacion consta de varias partes: <ol> <li>server Flask con Phyton</li> <li>index</li> <li>confirmacion de pedidos</li> <li>formulario para agregar platillos</li> <li>pagina de control para la cocina</li><li>interaccion con java script</li></ol> Este menu es fue desarrollado y pensado en la aplicacion de el para pedidos en un negocio pequeño de manera local, ejecutandose en una pc antigua o una raspberry pi, esta cuenta con un portal cautivo. Su modo de uso es conectandose a una red wifi compartida por el raspberry pi y ejecutado con un script hecho en phyton. Esto para que el cliente una vez conectado a la red sea redirigido al menu y pueda ordenar.
+        al igual se en desarrollo esta el mismo menu con la arquitectura del framework ruby on rails. teniendo mejoras como el loggin del usuario, el uso de hotwire para actualizacion en tiempo real, arquitectura MVC entre otras.</p>
+    </section>
+    <section>
+      <h2>index</h2>
+      <img src="{{ url_for('static', filename='img/index.jpeg')}}" alt="vista del menu" class="index">
+      <p>Esta es la vista principal del menu, donde se muestran los platillos disponibles para ordenar, con su descripcion y precio. El cliente puede seleccionar la cantidad de cada platillo y agregarlo al carrito de compras.Esta tambien esta ordenada secciones y tiene un carrusel de imagenes con la vista principal de cada seccion.Por ultimo pero no menos importante cuenta con sistema de logueo para que el administradort pueda agregar platillos.</p>
+    </section>
+    <section>
+      <h2>confirmacion de pedidos</h2>
+      <img src="{{ url_for('static', filename='img/confirmar_pedido.jpeg')}}" alt="vista de confirmacion" class="confirmacion">
+      <p>La vista se muestra al hacer click en el carrito flotante. Esta es la vista de confirmacion de pedidos, donde el cliente puede revisar su orden antes de enviarla a la cocina. El cliente puede ver el resumen de su pedido, el total a pagar y un formulario para ingresar sus datos de contacto. Una vez que el cliente confirma su pedido, este es enviado a la cocina y se muestra un mensaje de agradecimiento.</p>
+    </section>
+    <section>
+      <h2>formulario para agregar platillos</h2>
+      <img src="{{ url_for('static', filename='img/Administracion.jpeg')}}" alt="vista de agregar platillos" class="agregar">
+      <p>Esta es la vista del formulario para agregar platillos, donde el administrador puede ingresar los datos de un nuevo platillo para que este sea agregado al menu. El formulario cuenta con campos para el nombre, descripcion, precio, categoria e imagen del platillo. Una vez que el administrador envia el formulario, el nuevo platillo es agregado al menu y se muestra un mensaje de exito.</p>
+    </section>
+    <section>
+      <h2>pagina de control para la cocina</h2>
+      <img src="{{ url_for('static', filename='img/cocina.jpeg')}}" alt="vista de cocina" class="cocina">
+      <p>Esta es la vista de la pagina de control para la cocina, donde el personal de la cocina puede ver los pedidos que han sido realizados por los clientes. La pagina muestra una lista de pedidos con los detalles de cada uno, incluyendo los platillos ordenados, la cantidad y los datos de contacto del cliente. El personal de la cocina puede marcar los pedidos como completados una vez que han sido preparados.</p>
+    </section>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/carousel.js') }}"></script>
+
+</body>
+</html>

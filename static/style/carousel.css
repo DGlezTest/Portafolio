@@ -1,0 +1,172 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+html { font-size:62.5%; }
+
+body { 
+  background-color:#111827;
+  font-family: Arial, sans-serif;
+  color: #000;
+}
+
+.slideshow {
+  width:100vw;
+  height:100vh;
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  transition: background-image 0.8s ease, background-color 0.8s ease;
+  position:relative;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  padding: 4rem;
+}
+
+.info-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 4rem;
+  max-width: 35%;
+  z-index: 10;
+}
+
+.info-title {
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+}
+
+.info-text {
+  font-size: 1.6rem;
+  line-height: 1.5;
+  color: #000;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.7);
+}
+
+.carousel-container {
+  position: absolute;
+  top: 50%;  
+  left: 50%; 
+  transform: translate(25%, -50%);
+}
+
+.carousel {
+  position: relative;
+  width:70rem;
+  height:70rem;
+  border:1px dashed #eebe97;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.slide {
+  position:absolute;
+  border-radius:50%;
+  outline:0.2px solid #fff;
+  width:6rem;
+  height:6rem;
+  background-size: cover;
+  background-position: center;
+  transition: transform 1s cubic-bezier(0.25,0.1,0.25,1), opacity 0.5s;
+  z-index: 1;
+}
+
+.arrow-controls {
+  position: absolute;
+  right: 12rem;       
+  bottom: 4rem;
+  transform: none;
+  display: flex;
+  flex-direction: row; 
+  gap: 2rem;
+  z-index: 20;
+}
+
+.arrow {
+  font-size: 3rem;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.5);
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s;
+}
+
+.arrow:hover {
+  background: rgba(255,255,255,0.8);
+}
+
+/* --- Estilos Responsivos para Móviles --- */
+@media (max-width: 768px) {
+  .slideshow {
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 2rem;
+    padding-top: 4rem; /* Espacio para el texto */
+  }
+
+  .info-panel {
+    position: relative;
+    max-width: 100%;
+    padding-left: 0;
+    text-align: center;
+    margin-bottom: 2rem;
+    flex: 0;
+  }
+
+  .info-title {
+    font-size: 2.8rem;
+  }
+
+  .info-text {
+    font-size: 1.4rem;
+    max-height: 120px; /* Limita la altura del texto */
+    overflow-y: auto; /* Permite scroll si el texto es muy largo */
+  }
+
+  .carousel-container {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+  }
+
+  .carousel {
+    width: 40rem; /* Tamaño reducido para móviles */
+    height: 40rem;
+  }
+
+  .slide {
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .arrow-controls {
+    width: 100%;
+    left: 0;
+    right: 0;
+    bottom: 2rem;
+    justify-content: center;
+    gap: 4rem;
+  }
+}

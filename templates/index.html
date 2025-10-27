@@ -1,20 +1,21 @@
 <!DOCTYPE html>
-<html lang+"es"></html>
+<html lang="es"></html>
 
 <head>
   <meta charset="UTF-8"/>
   <meta name= "viewport" content= "width=device-width, initial-scale=1.0" /> 
   <title>Mi portafolio  - David </title>
-  <link rel="stylesheet" href= "{{ url_for('static', filename='style/style.css') }}"> >
+  <link rel="stylesheet" href= "{{ url_for('static', filename='style/style.css') }}"> 
   <script src="{{ url_for('static', filename='js/script.js') }}"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+  <nav class="underline-nav">
   <header>
-    <nav>
       <ul>
         <li><a href="#sobre-mi">Sobre mi</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
     </nav>
@@ -22,38 +23,81 @@
 
   <section id="sobre-mi">
     <h1>Hola soy David</h1>
-    <img src="{{ url_for('static', filename='img/mi-foto.jpeg')}}" alt="foto de luis" class="foto-perfil"
-    <p> soporte tecnico apacionado por la programacion, las matematicas y los videojuegos. Estoy aprendiendo desarrollo web y QA testing.Para especializarme profecionalmente </p>
-   <a href="{{ url_for('static', filename='docs/CV.pdf') }}" class="btn-descargar" target="_blank" rel="noopener noreferrer">
+    <img src="{{ url_for('static', filename='img/mi-foto.jpeg')}}" alt="foto de luis" class="foto-perfil">
+    <p> Estudie Ingenieria Mecanica en "Esime Culhuacan", dedicandome actualmente al soporte tecnico en Teleurban, apacionado por la programacion, las matematicas y los videojuegos. Estoy aprendiendo desarrollo web y QA testing.Area en la que me gustaria  especializarme profecionalmente a futuro </p>
+   <a href="{{ url_for('static', filename='docs/CV_LuisDavid_.pdf') }}" class="btn-descargar" target="_blank" rel="noopener noreferrer">
   <i class="fas fa-file-download"></i> Ver CV
 </a>
-
-
   </section>
 
   <section id="proyectos">
     <h2>Proyectos</h2>
-    <url>
-      <li>Proyecto 1: Pagina basica con html y css.</li>
-      <li>Proyecto 2: Servidor local con Phyton</li>
-    </url>
+    <div class="proyectos-container">
+      <div class="card">
+        <img src="{{ url_for('static', filename='img/menu.jpeg')}}" alt="Menu digital">
+        <div class="content">
+          <h2>Menu</h2>
+          <div class="social">
+            <div class=" item">
+              <div class="body">aplicacion de menu digital para restaurantes <a href="{{ url_for('show_menu') }}" > ver mas...</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="{{ url_for('static', filename='img/tienda.jpg')}}" alt="Tienda en linea">
+      <div class="content">
+        <h2>Tienda</h2>
+        <div class="social">
+          <div class=" item">
+            <div class="body">aplicacion de tienda en linea <a href="{{ url_for('show_store') }}">ver mas...</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="{{ url_for('static', filename='img/plc.png')}}" alt="Scripts de Arduino y PLC">
+      <div class="content">
+        <h2>Arduino y PLC Scripts</h2>
+        <div class="social">
+          <div class=" item">
+            <div class="body">Colección de scripts para proyectos de automatización con Arduino y PLC. <a href="{{ url_for('download_scripts') }}">Descargar archivos...</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
   </section>
+
+  
+
+  <section id="experiencia">
+    <h2>Experiencia</h2>
+    <p>Actualmente mi trabajo de cabecera es el de mantenimiento en Teleurban, mi carrera la cual es ingenieria mecanica y el trabajo que he desempeñado me ha llevado por este camino, logrando asi experiencia en redes y cableado estructurado. Sin embargo al igual he podido integrame en proyectos diversos los cuales enlisto a continuacionen:</p>
+    <ul>
+      <li>optimizacion de cuchilla en maquina de produccion de barras de amaranto (control de motor a pasos con arduino)</li>
+      <li>troqueladora de balas de 9 y 12 mm (diseño para maquinado de piezas, ensamble, programacion con maquina cnc y control de la maquina con plc y motores a pasos)</li>
+      <li>diseño con solid works y autocad</li>
+      <li>Al igual que he elaborado proyectos basicos de domotica e IOT por mi cuenta(arduino y raspberry pi)</li>
+
+    </ul>
+  </section>
+
+    
 
   <section id="contacto">
     <h2>Contacto</h2>
-    <p>Puedes escribirme a: <strong> dglez.test@gmail.com</strong></p>
+    <p>Puedes escribirme a: <strong> dglez.test@gmail.com     tel:5567685453  </strong> </p>
   </section>
+  
 
 
   <footer>
     <p>&copy; 2025 David Gonzalez</p>
   </footer>
-
-  <figure>
-   <img src="https://pm1.aminoapps.com/6223/a30f4be3f748039b9ddbb3c7ec93d08b7f9e1942_hq.jpg" 
-    alt="imagen"  
-    class="centrar-img">
-  </figure>
 
 </body>
 </html>

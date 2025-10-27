@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Tienda</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style/style.css') }}">
+</head>
+<body>
+    <header>
+        <nav class="underline-nav">
+            <ul>
+                <li><a href="{{ url_for('home') }}#sobre-mi">Sobre mi</a></li>
+                <li><a href="{{ url_for('home') }}#proyectos">Proyectos</a></li>
+                <li><a href="{{ url_for('home') }}#experiencia">Experiencia</a></li>
+                <li><a href="{{ url_for('home') }}#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="tienda-details">
+            <h1>Proyecto: Tienda en Línea con Ruby on Rails</h1>
+            <img src="{{ url_for('static', filename='img/tienda.jpg')}}" alt="Tienda en linea" style="max-width: 50%; border-radius: 10px;">
+            <p>
+                Esta aplicación de tienda en línea fue desarrollada siguiendo la guía oficial de "Getting Started" de Ruby on Rails. El proyecto sirvió como una introducción práctica a los fundamentos del framework, cubriendo conceptos clave para construir una aplicación web funcional.
+            </p>
+            <h2>Características Principales</h2>
+            <ul>
+                <li><strong>Arquitectura MVC:</strong> Se implementó el patrón Modelo-Vista-Controlador para organizar la lógica de la aplicación, la interfaz de usuario y la gestión de datos.</li>
+                <li><strong>CRUD de Artículos:</strong> La aplicación permite crear, leer, actualizar y eliminar (CRUD) artículos, demostrando el manejo de recursos a través de rutas RESTful.</li>
+                <li><strong>Sistema de Comentarios:</strong> Se añadió una funcionalidad para que los usuarios puedan dejar comentarios en los artículos, explorando las relaciones entre modelos (un artículo tiene muchos comentarios).</li>
+                <li><strong>Validaciones de Modelo:</strong> Se aplicaron validaciones para asegurar la integridad de los datos, como la presencia de un título y un cuerpo en cada artículo.</li>
+                <li><strong>Rails como Herramienta de Línea de Comandos:</strong> Se utilizó la CLI de Rails para generar modelos, controladores y migraciones, agilizando el proceso de desarrollo.</li>
+            </ul>
+            <p>
+                Este proyecto fue fundamental para comprender el ecosistema de Ruby on Rails y sentó las bases para el desarrollo de aplicaciones web más complejas. Puedes encontrar la guía que se siguió en el <a href="https://guides.rubyonrails.org/getting_started.html" target="_blank" rel="noopener noreferrer">sitio oficial de Ruby on Rails</a>.
+            </p>
+            <a href="{{ url_for('home') }}#proyectos" class="btn-back">Volver a Proyectos</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 David Gonzalez</p>
+    </footer>
+</body>
+</html>
